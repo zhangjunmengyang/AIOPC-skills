@@ -2,7 +2,7 @@
   "schema_version": 2,
   "description": "Unique outbound resource and reference URLs in docs/. An index entry is not an installation or quality certification.",
   "counts": {
-    "unique_urls": 2766,
+    "unique_urls": 2767,
     "documents_per_language": 36
   },
   "resources": [
@@ -3596,6 +3596,31 @@
         ],
         "zh": [
           "docs/zh/03-product.md"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/FlicLabs/creditable-mcp/blob/main/skills/creditable/SKILL.md",
+      "entries": {
+        "en": [
+          {
+            "name": "creditable",
+            "description": "Find investor pitch routes and startup credits via MCP, then submit to Creditable only with the founder’s explicit approval."
+          }
+        ],
+        "zh": [
+          {
+            "name": "creditable",
+            "description": "通过 MCP 查询投资机构的项目投递渠道和创业优惠额度，仅在创始人明确同意后向 Creditable 提交申请。"
+          }
+        ]
+      },
+      "sources": {
+        "en": [
+          "docs/en/founder-packs.md"
+        ],
+        "zh": [
+          "docs/zh/founder-packs.md"
         ]
       }
     },

@@ -2,7 +2,7 @@
 
 # 🧑‍💼 Founder Packs, by capability
 
-99 skills from resciencelab/opc-skills, ognjengt/founder-skills, jakeschincariol/founder-skill, ferdinandobons/startup-skill, ncklrs/startup-os-skills and slavingia/skills, re-grouped by capability.
+100 skills from resciencelab/opc-skills, ognjengt/founder-skills, jakeschincariol/founder-skill, ferdinandobons/startup-skill, ncklrs/startup-os-skills, slavingia/skills and FlicLabs/creditable-mcp, re-grouped by capability.
 
 ---
 
@@ -99,6 +99,7 @@
 
 ### Pricing & finance
 
+- **[creditable](https://github.com/FlicLabs/creditable-mcp/blob/main/skills/creditable/SKILL.md)** — Find investor pitch routes and startup credits via MCP, then submit to Creditable only with the founder’s explicit approval.
 - **[pricing-strategist](https://github.com/ognjengt/founder-skills/blob/HEAD/skills/pricing-strategist/SKILL.md)** — Pricing strategist.
 - **[founder-pricing](https://github.com/Jakeschincariol/founder-skill/blob/HEAD/skills/founder-pricing/SKILL.md)** — Founder pricing.
 - **[founder-cfo](https://github.com/Jakeschincariol/founder-skill/blob/HEAD/skills/founder-cfo/SKILL.md)** — Founder CFO.
