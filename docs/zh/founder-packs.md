@@ -2,7 +2,7 @@
 
 # 🧑‍💼 创始人技能包（按能力拆）
 
-把 resciencelab/opc-skills、ognjengt/founder-skills、jakeschincariol/founder-skill、ferdinandobons/startup-skill、ncklrs/startup-os-skills、slavingia/skills 里的 99 个技能，按能力重新分组。
+把 resciencelab/opc-skills、ognjengt/founder-skills、jakeschincariol/founder-skill、ferdinandobons/startup-skill、ncklrs/startup-os-skills、slavingia/skills、FlicLabs/creditable-mcp 里的 100 个技能，按能力重新分组。
 
 ---
 
@@ -99,6 +99,7 @@
 
 ### 定价与财务
 
+- **[creditable](https://github.com/FlicLabs/creditable-mcp/blob/main/skills/creditable/SKILL.md)** — 通过 MCP 查询投资机构的项目投递渠道和创业优惠额度，仅在创始人明确同意后向 Creditable 提交申请。
 - **[pricing-strategist](https://github.com/ognjengt/founder-skills/blob/HEAD/skills/pricing-strategist/SKILL.md)** — 定价策略。
 - **[founder-pricing](https://github.com/Jakeschincariol/founder-skill/blob/HEAD/skills/founder-pricing/SKILL.md)** — 创始人定价。
 - **[founder-cfo](https://github.com/Jakeschincariol/founder-skill/blob/HEAD/skills/founder-cfo/SKILL.md)** — 创始人 CFO。
